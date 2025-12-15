@@ -36,13 +36,4 @@ private:
 	int getSignalLevel(int usTimeOut, bool state);
 };
 
-// == function prototypes =======================================
-
-// void 	setDHTgpio(int gpio);
-// void 	errorHandler(int response);
-// int 	readDHT();
-// float 	getHumidity();
-// float 	getTemperature();
-// int 	getSignalLevel( int usTimeOut, bool state );
-
 #endif
